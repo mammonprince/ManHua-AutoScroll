@@ -1,6 +1,12 @@
 # 漫滑 · ManHua AutoScroll
 
-Android 8.0 及以上的本地滚动工具。适合阅读纵向漫画和长文章。由用户手动开始，可暂停、重置或关闭。
+漫滑｜专为哔哩哔哩漫画（B 漫）打造的非官方安卓自动滚屏工具。
+
+想白嫖积分和漫读券，又不想每天手划 5 本条漫？打开「今日推荐」，每本点一次开始，自动滚动 5 分钟，到点即停，解放双手！奖励以 B 漫活动规则和实际发放为准。
+
+[下载 Android 安装包](https://github.com/mammonprince/ManHua-AutoScroll/releases/latest) · 支持 Android 8.0 及以上
+
+每本结束后，悬浮控件会回到待机。手动打开下一本，再点一次 ▶ 即可。漫滑不自动换书、领取奖励或购买章节。实测曾获得阅读积分，漫读券尚未单独验证。
 
 ## 使用
 
@@ -20,3 +26,4 @@ Android 8.0 及以上的本地滚动工具。适合阅读纵向漫画和长文�
 ## 构建
 
 Kotlin 2.0.21、JDK 17、Android SDK 35、Gradle 8.9。安装 Gradle 后在仓库根目录执行 `gradle :app:assembleDebug`。也可运行 GitHub Actions 的 Android APK 工作流获取调试包。仓库不含密钥，CI 调试签名与手动分发包不同。
+
